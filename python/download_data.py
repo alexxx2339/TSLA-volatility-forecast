@@ -10,6 +10,7 @@ Run from the project root:
 
 from pathlib import Path
 
+import pandas as pd
 import yfinance as yf
 
 TICKER = "TSLA"
@@ -32,6 +33,11 @@ def main() -> None:
 
     if prices.empty:
         raise SystemExit("No data returned. Check your internet connection.")
+
+    # Drop the current New York trading day: during market hours it is a
+    # partial day, and shortly after the close Yahoo may still revise it.
+    today_ny = pd.Timestamp.now(tz="America/New_York").normalize().tz_localize(None)
+    prices = prices[prices.index < today_ny]
 
     prices.index.name = "date"
     prices.columns = [c.lower().replace(" ", "_") for c in prices.columns]
