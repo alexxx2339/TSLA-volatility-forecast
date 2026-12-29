@@ -1,0 +1,8 @@
+"measure","value"
+"persistence (alpha1 + beta1)","0.9838"
+"half-life of a shock (days)","42.5"
+"long-run annualised volatility","55%"
+"Student-t degrees of freedom","3.61"
+"Ljung-Box p, squared returns (10 lags)","<1e-04"
+"Ljung-Box p, squared std. residuals (10 lags)","0.0378"
+"log-likelihood","-5909.6"
