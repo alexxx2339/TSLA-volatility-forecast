@@ -1,0 +1,8 @@
+"test","series","null","statistic","p_value"
+"ADF","log price","unit root",-2.206,">0.10"
+"KPSS (trend)","log price","stationary",1.584,"<0.01"
+"ADF","returns","unit root",-15.128,"<0.01"
+"KPSS (level)","returns","stationary",0.077,">0.10"
+"Ljung-Box, 10 lags","returns","no autocorrelation",4.616,"0.915"
+"Ljung-Box, 10 lags","squared returns","no autocorrelation",263.618,"<1e-04"
+"Ljung-Box, 20 lags","squared returns","no autocorrelation",386.137,"<1e-04"
